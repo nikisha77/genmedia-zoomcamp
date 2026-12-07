@@ -1,0 +1,32 @@
+{
+  "started_at_utc": "2026-12-07T20:01:42.503807+00:00",
+  "seed": 42,
+  "per_asset_seconds": [
+    3.077,
+    2.98,
+    2.956,
+    6.978,
+    4.813,
+    6.108,
+    2.881,
+    5.225,
+    5.1,
+    3.498
+  ],
+  "retries_per_asset": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "median_seconds": 4.156,
+  "mean_seconds": 4.362,
+  "total_generation_seconds": 43.617,
+  "wall_clock_seconds": 50.666
+}
